@@ -2,7 +2,7 @@
 // WiFi
 // -----------------------------------------------------------------------------
 
-#define WIFI_SSID "<network_sid>"
+#define WIFI_SSID "<network_ssid>"
 #define WIFI_PASSWORD "network_password"
 
 
