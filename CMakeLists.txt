@@ -13,12 +13,10 @@ if(WIN32)
 else()
     set(USERHOME $ENV{HOME})
 endif()
-
 set(sdkVersion 2.3.1)
-set(toolchainVersion 13_2_Rel1)
+set(toolchainVersion 15_2_Rel1)
 set(picotoolVersion 2.3.1)
 set(picoVscode ${USERHOME}/.pico-sdk/cmake/pico-vscode.cmake)
-
 if (EXISTS ${picoVscode})
     include(${picoVscode})
 endif()
