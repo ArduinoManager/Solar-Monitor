@@ -1,6 +1,6 @@
 # Solar-Monitor
 
-This project contains the demo firmware (for Pico 2 / 2 W) used in the Instructable **MQTT Manager: Monitor and Control a Solar-Powered IoT Station With Raspberry Pi Pico W** ([temporary link] https://www.instructables.com/editor/E9XVIRVMX82SSLB) to demonstrate some of the features provided by **MQTT Manager**.
+This project contains the demo firmware (for Pico 2 / 2 W) used in the Instructable **MQTT Manager: Monitor and Control a Solar-Powered IoT Station With Raspberry Pi Pico W** ([Read Instructable](https://www.instructables.com/MQTT-Manager-Monitor-and-Control-a-Solar-Powered-I)) to demonstrate some of the features provided by **MQTT Manager**.
 
 **MQTT Manager** is an application for iPhone, iPad, Mac, and Apple Watch that lets you monitor and control devices communicating through MQTT.
 
