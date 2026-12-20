@@ -34,7 +34,7 @@ The project is created for Pico 2 W but you can switch it to Pico W:
 
 1) Click in the side bar on Raspberry Pi Pico Extension 
 2) Switch Board
-3) Select pico
+3) Select pico_w
 
 ## How to compile and run it
 
